@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANSV ms-core | Prototipo</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- BoxIcons (para iconos elegantes) -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <!-- Estilos locales -->
+    <link rel="stylesheet" href="./css/variables.css">
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./css/components.css">
+    <link rel="stylesheet" href="./css/layout.css">
+    <link rel="stylesheet" href="./css/dashboard.css">
+    <link rel="stylesheet" href="./css/modals.css">
+</head>
+
+<body class="light-theme">
+
+    <!-- Contenedor Principal -->
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar glass-effect" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-box">
+                    <i class='bx bx-shield-quarter text-accent'></i>
+                    <h2>ms-core</h2>
+                </div>
+                <button class="toggle-btn" id="toggle-sidebar">
+                    <i class='bx bx-menu'></i>
+                </button>
+            </div>
+
+            <ul class="nav-links">
+                <li class="nav-item active" data-target="dashboard">
+                    <i class='bx bx-grid-alt'></i>
+                    <span class="link-name">Dashboard</span>
+                </li>
+                <li class="nav-item" data-target="usuarios">
+                    <i class='bx bx-user-circle'></i>
+                    <span class="link-name">Usuarios & Roles</span>
+                </li>
+                <li class="nav-item" data-target="catalogos">
+                    <i class='bx bx-book-content'></i>
+                    <span class="link-name">Catálogos</span>
+                </li>
+                <li class="nav-item" data-target="evidencias">
+                    <i class='bx bx-file-blank'></i>
+                    <span class="link-name">Evidencias</span>
+                </li>
+                <li class="nav-item" data-target="auditoria">
+                    <i class='bx bx-check-shield'></i>
+                    <span class="link-name">Auditoría</span>
+                </li>
+                <li class="nav-item" data-target="notificaciones">
+                    <i class='bx bx-envelope'></i>
+                    <span class="link-name">Notificaciones</span>
+                </li>
+            </ul>
+
+            <div class="user-profile">
+                <div class="profile-img">
+                    <i class='bx bx-street-view'></i>
+                </div>
+                <div class="profile-info">
+                    <p class="name">Admin Global</p>
+                    <p class="role">Planeación / Tecnología</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Contenido Principal -->
+        <main class="main-content">
+
+            <!-- Header Top -->
+            <header class="top-header glass-effect">
+                <div class="search-box">
+                    <i class='bx bx-search'></i>
+                    <input type="text" placeholder="Buscar en ms-core (ej: ID, Usuario, Evidencia)...">
+                </div>
+
+                <div class="header-actions">
+                    <div class="theme-switch" id="theme-switch" title="Cambiar Tema">
+                        <i class='bx bx-moon'></i>
+                    </div>
+                    <div class="notification-box">
+                        <i class='bx bx-bell'></i>
+                        <span class="badge">3</span>
+                    </div>
+                    <div class="session-badge">
+                        <i class='bx bx-timer'></i>
+                        <span>Token activo</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Área Dinámica de Páginas -->
+            <div class="pages-container" id="pages-container">
+                <!-- Se cargará aquí el contenido vía JS -->
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Scripts Globales -->
+    <script src="./js/app.js"></script>
+    <script src="./js/data-mock.js"></script>
+
+    <!-- Componentes y Páginas -->
+    <script src="./pages/dashboard.js"></script>
+    <script src="./pages/usuarios.js"></script>
+    <script src="./pages/catalogos.js"></script>
+    <script src="./pages/evidencias.js"></script>
+    <script src="./pages/auditoria.js"></script>
+</body>
+
+</html>
